@@ -1,1 +1,1 @@
-Welcome to the python- wiki!
+想到就记下，避免自己忘了，欢迎有兴趣的小伙伴一起来学习
